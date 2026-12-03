@@ -362,3 +362,6 @@
 {"data":{},"day":"2026-12-02","price":150.47,"reason":"172 Reddit mentions, trending on StockTwits","source":"chatter","symbol":"MRVL","wrong_if":"Logged to measure chatter, not as a recommendation"}
 {"data":{},"day":"2026-12-02","price":109.663,"reason":"53 Reddit mentions, trending on StockTwits","source":"chatter","symbol":"CRDO","wrong_if":"Logged to measure chatter, not as a recommendation"}
 {"data":{},"day":"2026-12-02","price":4.975,"reason":"53 Reddit mentions","source":"chatter","symbol":"WB","wrong_if":"Logged to measure chatter, not as a recommendation"}
+{"data":{},"day":"2026-12-03","price":70.96,"reason":"145 Reddit mentions, trending on StockTwits","source":"chatter","symbol":"MSTR","wrong_if":"Logged to measure chatter, not as a recommendation"}
+{"data":{},"day":"2026-12-03","price":183.14,"reason":"80 Reddit mentions","source":"chatter","symbol":"CRM","wrong_if":"Logged to measure chatter, not as a recommendation"}
+{"data":{},"day":"2026-12-03","price":3.53,"reason":"81 Reddit mentions","source":"chatter","symbol":"LAES","wrong_if":"Logged to measure chatter, not as a recommendation"}
