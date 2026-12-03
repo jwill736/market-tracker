@@ -215,3 +215,4 @@ alerted,kind,symbol,issuer_cik,company,detail,url
 2026-12-03,13d,AXTI,0001051627,AXT INC,Ken Griffin: SCHEDULE 13G,https://www.sec.gov/Archives/edgar/data/1051627/000110465926133869/0001104659-26-133869-index.htm
 2026-12-03,13d,CTRI,0001981599,"Centuri Holdings, Inc.",Carl Icahn: SCHEDULE 13D/A,https://www.sec.gov/Archives/edgar/data/1981599/000153949726003146/0001539497-26-003146-index.htm
 2026-12-03,big,LRN,0001157408,"Stride, Inc.",Haggart Dylan G.: $9.7M,
+2026-12-03,cluster,IESC,0001048268,"IES Holdings, Inc.","3 insiders, $1.2M",
