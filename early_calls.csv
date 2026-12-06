@@ -1843,3 +1843,7 @@ day,time,symbol,kinds,strength,early,price,headline
 2026-12-05,15:04,RDDT,social,32.8,0,97.39,"Reddit mentions 31 in 24 h, up from 5; rank 76 → 15"
 2026-12-05,23:44,ECC,social,36.7,1,2.72,"Reddit mentions 33 in 24 h, up from 3; rank 134 → 7"
 2026-12-05,23:44,HBAR-USD,social,35.0,1,0.05232,"A sharp HBAR rebound has traders pointing to renewed buying and speculative rotation into quantum-resistant crypto projects, though some question whether the move is a short-lived pump. The community "
+2026-12-06,05:27,BTC-USD,"social,crypto",46.7,0,43973.93,"Bitcoin's sharp selloff is driving discussion, with traders debating whether widely discussed AI and quantum-computing security risks are a genuine threat or overstated fear. Bearish posts warn of fur"
+2026-12-06,05:27,HYPE-USD,"social,crypto",45.4,1,60.61,"HYPE is drawing attention for its volatile price action alongside confidence in Hyperliquid's growth, with traders pointing to fee-funded buybacks and burns and institutional or regulated-market integ"
+2026-12-06,05:27,SOL-USD,"social,crypto",39.1,1,58.87,"Solana is being discussed amid a broad crypto selloff tied to fears that AI or future quantum advances could threaten blockchain cryptography, with leveraged liquidations adding to market pressure. Tr"
+2026-12-06,05:27,STRK-USD,"social,crypto",61.7,1,0.0587,"STRK's sharp rally and expanding volume are being tied by traders to StarkWare's quantum-security positioning and CEO warnings that quantum risks may be closer than expected, alongside discussion of S"
