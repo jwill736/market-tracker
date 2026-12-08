@@ -226,3 +226,9 @@ alerted,kind,symbol,issuer_cik,company,detail,url
 2026-12-05,cluster,ECVT,0001708035,Ecovyst Inc.,"3 insiders, $400,970",
 2026-12-07,big,BHVN,0001935979,Biohaven Ltd.,Yetimoglu John: $2.8M,
 2026-12-07,cluster,BWFG,0001505732,"Bankwell Financial Group, Inc.","4 insiders, $254,090",
+2026-12-08,13d,MASS,0001555279,908 Devices Inc.,Cathie Wood: SCHEDULE 13G/A,https://www.sec.gov/Archives/edgar/data/1555279/000110465926135260/0001104659-26-135260-index.htm
+2026-12-08,13d,PSNL,0001527753,"Personalis, Inc.",Cathie Wood: SCHEDULE 13G/A,https://www.sec.gov/Archives/edgar/data/1527753/000110465926135263/0001104659-26-135263-index.htm
+2026-12-08,13d,TWST,0001581280,Twist Bioscience Corp,Cathie Wood: SCHEDULE 13G/A,https://www.sec.gov/Archives/edgar/data/1581280/000110465926135264/0001104659-26-135264-index.htm
+2026-12-08,13d,TXG,0001770787,"10x Genomics, Inc.",Cathie Wood: SCHEDULE 13G/A,https://www.sec.gov/Archives/edgar/data/1770787/000110465926135261/0001104659-26-135261-index.htm
+2026-12-08,big,ABTC,0001755953,American Bitcoin Corp.,Mateen Justin: $2.1M,
+2026-12-08,cluster,REI,0001384195,"RING ENERGY, INC.","4 insiders, $222,957",
