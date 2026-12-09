@@ -232,3 +232,6 @@ alerted,kind,symbol,issuer_cik,company,detail,url
 2026-12-08,13d,TXG,0001770787,"10x Genomics, Inc.",Cathie Wood: SCHEDULE 13G/A,https://www.sec.gov/Archives/edgar/data/1770787/000110465926135261/0001104659-26-135261-index.htm
 2026-12-08,big,ABTC,0001755953,American Bitcoin Corp.,Mateen Justin: $2.1M,
 2026-12-08,cluster,REI,0001384195,"RING ENERGY, INC.","4 insiders, $222,957",
+2026-12-09,13d,CTRI,0001981599,"Centuri Holdings, Inc.",Carl Icahn: SCHEDULE 13D/A,https://www.sec.gov/Archives/edgar/data/1981599/000153949726003272/0001539497-26-003272-index.htm
+2026-12-09,13d,MNRO,0000876427,"MONRO, INC.",Carl Icahn: SCHEDULE 13D/A,https://www.sec.gov/Archives/edgar/data/876427/000153949726003274/0001539497-26-003274-index.htm
+2026-12-09,big,FRHC,0000924805,Freedom Holding Corp.,Lukyanov Sergey: $1.6M,
