@@ -389,3 +389,5 @@
 {"data":{},"day":"2026-12-10","price":12.68,"reason":"SIMPSON BOB R (Director) bought $3.1M (not a yearly habit); quiet: 26 headlines this week, among the quietest third of these companies","source":"sleeper","symbol":"TXO","wrong_if":"Insiders sell, or the screen grade falls below 50"}
 {"data":{},"day":"2026-12-10","price":316.37,"reason":"217 Reddit mentions, trending on StockTwits","source":"chatter","symbol":"AVGO","wrong_if":"Logged to measure chatter, not as a recommendation"}
 {"data":{},"day":"2026-12-10","price":208.1,"reason":"58 Reddit mentions, trending on StockTwits","source":"chatter","symbol":"ADBE","wrong_if":"Logged to measure chatter, not as a recommendation"}
+{"data":{"grades":{"low_issuance":99,"momentum":88,"quality":81,"value":90},"list":"all"},"day":"2026-12-11","price":86.09,"reason":"Screen grade 90/100","source":"qvm","symbol":"BFH","wrong_if":"Grade falls below 50, or it lags VOO by 15+ points over 12 months"}
+{"data":{},"day":"2026-12-11","price":77.33,"reason":"37 Reddit mentions","source":"chatter","symbol":"IBKR","wrong_if":"Logged to measure chatter, not as a recommendation"}
