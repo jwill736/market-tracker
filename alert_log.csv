@@ -239,6 +239,9 @@ alerted,kind,symbol,issuer_cik,company,detail,url
 2026-12-11,big,MELI,0001099590,MERCADOLIBRE INC,Sanders Richard A: $5.0M,
 2026-12-11,big,UTI,0001261654,UNIVERSAL TECHNICAL INSTITUTE INC,"Coliseum Capital Management, LLC: $32.5M",
 2026-12-12,13d,CTRI,0001981599,"Centuri Holdings, Inc.",Carl Icahn: SCHEDULE 13D/A,https://www.sec.gov/Archives/edgar/data/1981599/000153949726003324/0001539497-26-003324-index.htm
+2026-12-15,big,NMM,0001415921,Navios Maritime Partners L.P.,Frangou Angeliki: $1.5M,
+2026-12-15,big,SYM,0001837240,Symbotic Inc.,PAGLIUCA STEPHEN G: $3.2M,
+2026-12-15,big,TEAM,0001650372,Atlassian Corp,Cannon-Brookes Michael: $1.7M,
 2026-12-15,cluster,BG,0001996862,Bunge Global SA,"3 insiders, $2.0M",
 2026-12-15,cluster,CTRN,0001318484,Citi Trends Inc,"5 insiders, $371,524",
 2026-12-15,cluster,ETD,0000896156,ETHAN ALLEN INTERIORS INC,"3 insiders, $192,910",
