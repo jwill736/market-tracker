@@ -255,8 +255,10 @@ alerted,kind,symbol,issuer_cik,company,detail,url
 2026-12-15,cluster,UPST,0001647639,"Upstart Holdings, Inc.","3 insiders, $2.9M",
 2026-12-15,cluster,USCB,0001901637,"USCB FINANCIAL HOLDINGS, INC.","3 insiders, $136,490",
 2026-12-16,13d,CVI,0001376139,CVR ENERGY INC,Carl Icahn: SCHEDULE 13D/A,https://www.sec.gov/Archives/edgar/data/1376139/000119312526498040/0001193125-26-498040-index.htm
+2026-12-16,big,BRSL,0001619762,Brightstar Lottery PLC,Drago Enrico: $3.9M,
 2026-12-16,big,FLG,0000910073,"FLAGSTAR BANK, NATIONAL ASSOCIATION",Liberty 77 Capital L.P.: $50.1M,
 2026-12-16,big,NASDAQ:SVC,0000945394,Service Properties Trust,PORTNOY ADAM D.: $1.1M,
 2026-12-16,cluster,BLBD,0001589526,Blue Bird Corp,"3 insiders, $136,388",
 2026-12-16,cluster,CAPL,0001538849,CrossAmerica Partners LP,"3 insiders, $382,723",
+2026-12-16,cluster,CLF,0000764065,CLEVELAND-CLIFFS INC.,"3 insiders, $2.8M",
 2026-12-16,cluster,HBCP,0001436425,"HOME BANCORP, INC.","3 insiders, $399,681",
