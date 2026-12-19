@@ -2051,3 +2051,6 @@ day,time,symbol,kinds,strength,early,price,headline
 2026-12-19,01:52,SLTE,filing,35.0,1,10.04,"Change in control (8-K): Fulcrum Therapeutics, Inc."
 2026-12-19,01:52,SPCX,social,34.8,0,154.0,"Reddit mentions 62 in 24 h, up from 12; rank 41 → 6"
 2026-12-19,01:52,TSLA,social,36.8,0,393.33,"Reddit mentions 80 in 24 h, up from 14; rank 32 → 5"
+2026-12-19,03:37,BB,social,36.8,0,12.72,Trending on StockTwits
+2026-12-19,03:37,PEPE-USD,"social,crypto",53.5,1,4e-06,"A sharp rebound and perceived relative strength versus the broader crypto market are drawing attention, with traders highlighting PEPE holding green as Bitcoin and other tokens weaken. Bulls are celeb"
+2026-12-19,03:37,PLTR,social,32.0,1,204.26,Trending on StockTwits
