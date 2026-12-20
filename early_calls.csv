@@ -2056,3 +2056,6 @@ day,time,symbol,kinds,strength,early,price,headline
 2026-12-19,03:37,PLTR,social,32.0,1,204.26,Trending on StockTwits
 2026-12-19,16:26,GNO-USD,crypto,31.0,1,82.42,"Trending on CoinGecko searches (#5), +22.0% in 24 h"
 2026-12-19,20:48,FA,social,32.8,1,21.07,"Reddit mentions 15 in 24 h, up from 0; rank 607 → 14"
+2026-12-20,03:20,CLF,"social,filing",41.9,1,11.91,Trending on StockTwits
+2026-12-20,03:20,FA,social,34.0,1,21.07,"Reddit mentions 20 in 24 h, up from 1; rank 633 → 4"
+2026-12-20,03:20,SLTE,filing,35.0,1,10.04,"Change in control (8-K): Fulcrum Therapeutics, Inc."
