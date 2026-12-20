@@ -2059,3 +2059,5 @@ day,time,symbol,kinds,strength,early,price,headline
 2026-12-20,03:20,CLF,"social,filing",41.9,1,11.91,Trending on StockTwits
 2026-12-20,03:20,FA,social,34.0,1,21.07,"Reddit mentions 20 in 24 h, up from 1; rank 633 → 4"
 2026-12-20,03:20,SLTE,filing,35.0,1,10.04,"Change in control (8-K): Fulcrum Therapeutics, Inc."
+2026-12-20,11:30,STRK-USD,"social,crypto",39.6,1,0.05016,"Attention centers on Starknet's post-quantum security narrative and proposed quantum-resistant Layer 1 development, as traders speculate that concern about quantum threats could drive rotation into ST"
+2026-12-20,11:30,TAO-USD,"social,crypto",36.2,1,172.87,"Traders are highlighting Coinbase staking, a reported daily TAO burn, and Bittensor's quantum-resistant upgrade as catalysts alongside its decentralized-AI narrative. Bullish posts point to improved a"
