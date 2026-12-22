@@ -277,3 +277,6 @@ alerted,kind,symbol,issuer_cik,company,detail,url
 2026-12-18,cluster,CMCL,0000766011,Caledonia Mining Corp Plc,"4 insiders, $473,527",
 2026-12-18,cluster,EQBK,0001227500,EQUITY BANCSHARES INC,"3 insiders, $278,401",
 2026-12-20,cluster,OPAL,0001842279,OPAL Fuels Inc.,"5 insiders, $328,066",
+2026-12-22,13d,BRK-B,0001067983,BERKSHIRE HATHAWAY INC,Warren Buffett: SCHEDULE 13D/A,https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/0001193125-26-505717-index.htm
+2026-12-22,big,NNI,0001258602,NELNET INC,DUNLAP MICHAEL S: $106.3M,
+2026-12-22,cluster,CMCT,0000908311,Creative Media & Community Trust Corp,"3 insiders, $117,109",
