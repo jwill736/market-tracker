@@ -282,6 +282,7 @@ alerted,kind,symbol,issuer_cik,company,detail,url
 2026-12-22,cluster,BBT,0001108134,Beacon Financial Corp,"4 insiders, $131,639",
 2026-12-22,cluster,CMCT,0000908311,Creative Media & Community Trust Corp,"3 insiders, $117,109",
 2026-12-22,cluster,UEC,0001334933,URANIUM ENERGY CORP,"4 insiders, $352,377",
+2026-12-23,13d,EVGO,0001821159,EVgo Inc.,George Soros: SCHEDULE 13D,https://www.sec.gov/Archives/edgar/data/1821159/000090266426004953/0000902664-26-004953-index.htm
 2026-12-23,13d,NXL,0001527352,"Nexalin Technology, Inc.",David Einhorn: SCHEDULE 13D/A,https://www.sec.gov/Archives/edgar/data/1527352/000182912626013727/0001829126-26-013727-index.htm
 2026-12-23,big,NAT,0001000177,NORDIC AMERICAN TANKERS Ltd,Hansson Alexander: $3.5M,
 2026-12-23,cluster,JUSH,0001909747,Jushi Holdings Inc.,"3 insiders, $10.2M",
