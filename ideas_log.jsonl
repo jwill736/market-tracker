@@ -426,3 +426,5 @@
 {"data":{},"day":"2026-12-22","price":32.83,"reason":"133 Reddit mentions, trending on StockTwits","source":"chatter","symbol":"ASTS","wrong_if":"Logged to measure chatter, not as a recommendation"}
 {"data":{},"day":"2026-12-22","price":285.87,"reason":"55 Reddit mentions","source":"chatter","symbol":"GOOG","wrong_if":"Logged to measure chatter, not as a recommendation"}
 {"data":{},"day":"2026-12-23","price":1.25,"reason":"53 Reddit mentions","source":"chatter","symbol":"XRX","wrong_if":"Logged to measure chatter, not as a recommendation"}
+{"data":{},"day":"2026-12-24","price":273.24,"reason":"77 Reddit mentions","source":"chatter","symbol":"AMZN","wrong_if":"Logged to measure chatter, not as a recommendation"}
+{"data":{},"day":"2026-12-24","price":5.82,"reason":"18 Reddit mentions, trending on StockTwits","source":"chatter","symbol":"USAR","wrong_if":"Logged to measure chatter, not as a recommendation"}
