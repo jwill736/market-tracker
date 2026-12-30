@@ -289,4 +289,5 @@ alerted,kind,symbol,issuer_cik,company,detail,url
 2026-12-23,cluster,JUSH,0001909747,Jushi Holdings Inc.,"3 insiders, $10.2M",
 2026-12-24,cluster,TROX,0001530804,Tronox Holdings plc,"3 insiders, $455,328",
 2026-12-29,big,GEMI,0002055592,"Gemini Space Station, Inc.","Winklevoss Capital Fund, LLC: $1.5M",
+2026-12-30,13d,IEP,0000813762,ICAHN ENTERPRISES L.P.,Carl Icahn: SCHEDULE 13D/A,https://www.sec.gov/Archives/edgar/data/813762/000153949726003432/0001539497-26-003432-index.htm
 2026-12-30,big,BBTX,0002044950,"Bambusa Therapeutics, Inc.","RA CAPITAL MANAGEMENT, L.P.: $1.3M",
