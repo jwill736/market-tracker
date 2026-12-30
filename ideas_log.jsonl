@@ -461,3 +461,4 @@
 {"data":{"cik":"0002078008"},"day":"2026-12-29","price":47.96,"reason":"Spin-off trading since 2026-03-27 (Versigent Ltd)","source":"spinoff","symbol":"VGNT","wrong_if":"It trails VOO by 15+ points after 12 months"}
 {"data":{"cik":"0002083785"},"day":"2026-12-29","price":82.34,"reason":"Spin-off trading since 2026-03-02 (Sunbelt Rentals Holdings, Inc.)","source":"spinoff","symbol":"SUNB","wrong_if":"It trails VOO by 15+ points after 12 months"}
 {"data":{"cik":"0002093101"},"day":"2026-12-29","price":6.68,"reason":"Spin-off trading since 2026-02-27 (Atrium Therapeutics, Inc.)","source":"spinoff","symbol":"RNA","wrong_if":"It trails VOO by 15+ points after 12 months"}
+{"data":{},"day":"2026-12-30","price":2.58,"reason":"33 Reddit mentions","source":"chatter","symbol":"CD","wrong_if":"Logged to measure chatter, not as a recommendation"}
