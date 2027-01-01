@@ -469,3 +469,7 @@
 {"data":{},"day":"2026-12-31","price":522.92,"reason":"44 Reddit mentions, trending on StockTwits","source":"chatter","symbol":"PANW","wrong_if":"Logged to measure chatter, not as a recommendation"}
 {"data":{},"day":"2026-12-31","price":212.92,"reason":"50 Reddit mentions, trending on StockTwits","source":"chatter","symbol":"PLTR","wrong_if":"Logged to measure chatter, not as a recommendation"}
 {"data":{},"day":"2026-12-31","price":14.46,"reason":"24 Reddit mentions, trending on StockTwits","source":"chatter","symbol":"BB","wrong_if":"Logged to measure chatter, not as a recommendation"}
+{"data":{},"day":"2027-01-01","price":65.46,"reason":"43 Reddit mentions","source":"chatter","symbol":"ON","wrong_if":"Logged to measure chatter, not as a recommendation"}
+{"data":{},"day":"2027-01-01","price":134.85,"reason":"104 Reddit mentions","source":"chatter","symbol":"NVDA","wrong_if":"Logged to measure chatter, not as a recommendation"}
+{"data":{},"day":"2027-01-01","price":389.99,"reason":"45 Reddit mentions","source":"chatter","symbol":"TSLA","wrong_if":"Logged to measure chatter, not as a recommendation"}
+{"data":{"cik":"0002128626"},"day":"2027-01-01","price":65.2,"reason":"Spin-off trading since 2026-10-01 (Vylor Inc.)","source":"spinoff","symbol":"VYLR","wrong_if":"It trails VOO by 15+ points after 12 months"}
