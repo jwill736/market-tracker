@@ -2271,3 +2271,5 @@ day,time,symbol,kinds,strength,early,price,headline
 2027-01-01,03:18,NKE,social,31.3,0,32.44,"Reddit mentions 16 in 24 h, up from 1; rank 196 → 16"
 2027-01-01,03:18,ON,social,37.2,1,65.46,"Reddit mentions 43 in 24 h, up from 5; rank 88 → 6"
 2027-01-01,03:18,ZDPY,filing,35.0,1,0.16,"Change in control (8-K): Zoned Properties, Inc."
+2027-01-01,11:17,BICO-USD,crypto,35.0,1,0.011014,"Trending on CoinGecko searches (#4), +67.9% in 24 h"
+2027-01-01,11:17,NEAR-USD,"social,crypto",37.1,1,2.7186,"NEAR's recent gains and elevated trading activity are drawing attention, with traders noting its relative strength and movement that has sometimes diverged from broader crypto. Some are accumulating a"
