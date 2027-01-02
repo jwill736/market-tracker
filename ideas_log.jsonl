@@ -473,3 +473,5 @@
 {"data":{},"day":"2027-01-01","price":134.85,"reason":"104 Reddit mentions","source":"chatter","symbol":"NVDA","wrong_if":"Logged to measure chatter, not as a recommendation"}
 {"data":{},"day":"2027-01-01","price":389.99,"reason":"45 Reddit mentions","source":"chatter","symbol":"TSLA","wrong_if":"Logged to measure chatter, not as a recommendation"}
 {"data":{"cik":"0002128626"},"day":"2027-01-01","price":65.2,"reason":"Spin-off trading since 2026-10-01 (Vylor Inc.)","source":"spinoff","symbol":"VYLR","wrong_if":"It trails VOO by 15+ points after 12 months"}
+{"data":{},"day":"2027-01-02","price":23.2,"reason":"screen grade 84/100 (quality, value, momentum, no dilution); quiet: 23 headlines this week, among the quietest third of these companies","source":"sleeper","symbol":"SSRM","wrong_if":"Insiders sell, or the screen grade falls below 50"}
+{"data":{},"day":"2027-01-02","price":26.67,"reason":"12 Reddit mentions","source":"chatter","symbol":"JD","wrong_if":"Logged to measure chatter, not as a recommendation"}
